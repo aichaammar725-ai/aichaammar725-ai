@@ -1,6 +1,8 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:111827,45:312E81,100:0E7490&text=Aicha%20Ammar&fontColor=F8FAFC&fontSize=48&fontAlignY=38&desc=Digital%20Marketing%20%E2%80%A2%20Web%20Development%20%E2%80%A2%20Automation&descAlignY=60&descSize=16" width="100%" alt="Aicha Ammar — Digital Marketing, Web Development and Automation" />
 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=A78BFA&center=true&vCenter=true&width=760&lines=Hey+there!+Welcome+to+my+creative+space+%F0%9F%91%8B;Where+creativity+meets+strategy+%26+technology;Let%E2%80%99s+turn+ideas+into+digital+experiences!" alt="Animated welcome: Hey there! Welcome to my creative space" />
+
   <h3>Building Digital Experiences &amp; Smart Solutions</h3>
   <p>Strategy-minded. Creative by nature. Curious about technology.</p>
 
