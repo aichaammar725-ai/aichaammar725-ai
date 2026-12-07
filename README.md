@@ -15,21 +15,22 @@
 
 ## 👩‍💻 Professional profile
 
-I’m **Aicha Ammar**, a digital professional with a hybrid background in **Digital Marketing (Master’s) and Business Computing**. I combine analytical thinking with creativity, bringing together data, technology and visual communication to build engaging digital experiences.
+I’m **Aicha Ammar**, a digital professional, **painter and visual artist** with a hybrid background in **Digital Marketing (Master’s) and Business Computing**. I combine analytical thinking with creativity, bringing together data, technology and visual communication to build engaging digital experiences.
 
-My experience includes web application development, business process automation, customer-data analysis, promotional video production and creative entrepreneurship. I enjoy understanding a need, shaping an idea and turning it into a practical solution.
+Alongside my digital work, I run my own **art business**, where I create personalized paintings and am involved in buying and selling artworks. My experience also includes web application development, business process automation, customer-data analysis and promotional video production. I enjoy turning ideas into practical solutions—whether digital or artistic.
 
 **Areas of interest:** Digital Marketing · Web Development · UX/UI · Data & Business Intelligence · Workflow Automation · Content Creation · Branding
 
 ## 💼 Professional experience
 
-### Founder & Marketing Lead | Independent Creative Business
+### Founder, Painter & Marketing Lead | Independent Art Business
 **2026 – Present**
 
-- Create and sell personalized painted artworks.
-- Manage brand activities and product presentation.
-- Produce promotional video content to increase visibility on social media.
-- Collect and analyse customer data to support sales and marketing decisions.
+- Work as a **painter and visual artist**, creating personalized paintings and original artworks.
+- Run an independent art business focused on buying and selling artworks.
+- Manage the brand, product presentation and customer relationships.
+- Create promotional video content to grow the business’s visibility on social media.
+- Collect and analyse customer feedback and sales data to support business decisions.
 
 ### Final-Year Internship (PFE) | COKITANA
 **March 2025 – June 2025** · Web Development
@@ -119,7 +120,7 @@ A creative portfolio presenting my interests and work across marketing, web and 
 - Brand management, digital marketing and content planning
 - Promotional video creation and social media campaigns
 - Customer-data collection and analysis
-- Creative design, painting and visual identity
+- Painting, visual arts, creative design and art-business management
 - UX/UI thinking and user-focused communication
 
 ## 🎓 Certifications & courses
